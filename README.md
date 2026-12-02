@@ -9,8 +9,8 @@ MCA student at SRM Institute of Science and Technology and Gen-AI intern, buildi
 
 | Project | What it does | Tech |
 |---|---|---|
-| [**PersonaFlow AI**](https://github.com/YOUR-USERNAME/personaflow-ai) | Turns one campaign brief into a personalised email, web banner and AI agent script, with consent guardrails and human review | Python, JavaScript, Google Gemini 2.5, Streamlit |
-| [**AI Loan Approval Prediction System**](https://github.com/YOUR-USERNAME/ai-loan-approval-prediction) | Full-stack web app that predicts loan approval from applicant inputs using a supervised ML pipeline | Python, Scikit-Learn, Pandas, NumPy, SQL, HTML, CSS, JavaScript |
+| [**PersonaFlow AI**](https://github.com/abdul-basith-t/personaflow-ai) | Turns one campaign brief into a personalised email, web banner and AI agent script, with consent guardrails and human review | Python, JavaScript, Google Gemini 2.5, Streamlit |
+| [**AI Loan Approval Prediction System**](https://github.com/abdul-basith-t/ai-loan-approval-prediction) | Full-stack web app that predicts loan approval from applicant inputs using a supervised ML pipeline | Python, Scikit-Learn, Pandas, NumPy, SQL, HTML, CSS, JavaScript |
 
 ## 🛠️ Tech Stack
 
